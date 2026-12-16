@@ -1,5 +1,124 @@
 [
   {
+    "type": "New Application Scope",
+    "date": "2026-12-16",
+    "name": "ContentHub-Catalog.Read.All",
+    "scheme": "Application",
+    "description": "Allows the app to read the Content Hub catalog of published security content packages and the content items they ship, without a signed-in user. Does not grant access to what the organization has installed."
+  },
+  {
+    "type": "New Application Scope",
+    "date": "2026-12-16",
+    "name": "ChannelCallEvents.Read.All",
+    "scheme": "Application",
+    "description": "Allows the app to read call event information for channels for all users in your organization without a signed-in user."
+  },
+  {
+    "type": "New DelegatedWork Scope",
+    "date": "2026-12-16",
+    "name": "ContentHub-Installed.Read.All",
+    "scheme": "DelegatedWork",
+    "description": "Allows the app to read which Content Hub security content packages and package-scoped content items your organization has installed and at what versions, on behalf of the signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content."
+  },
+  {
+    "type": "New Application Scope",
+    "date": "2026-12-16",
+    "name": "DynamicPermissionSessions.Read.All",
+    "scheme": "Application",
+    "description": "Allows the app to read all Dynamic Access sessions in your organization for administrative inspection without a signed-in user. Includes intent and clarification content. Does not allow session creation, continuation, submission, or other changes."
+  },
+  {
+    "type": "New DelegatedWork Scope",
+    "date": "2026-12-16",
+    "name": "DynamicPermissionSessions.Read.All",
+    "scheme": "DelegatedWork",
+    "description": "Allows the app to read all Dynamic Access sessions in your organization for administrative inspection on behalf of the signed-in user. Includes intent and clarification content. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not allow session creation, continuation, submission, or other changes."
+  },
+  {
+    "type": "New Application Scope",
+    "date": "2026-12-16",
+    "name": "ContentHub-Installed.Read.All",
+    "scheme": "Application",
+    "description": "Allows the app to read which Content Hub security content packages and package-scoped content items the organization has installed and at what versions, without a signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content."
+  },
+  {
+    "type": "New DelegatedWork Scope",
+    "date": "2026-12-16",
+    "name": "ChannelCallEvents.Read",
+    "scheme": "DelegatedWork",
+    "description": "Allows the app to read call event information for channels in an organization for the signed-in user."
+  },
+  {
+    "type": "New Application Scope",
+    "date": "2026-12-16",
+    "name": "DynamicPermissionRequests.Read.All",
+    "scheme": "Application",
+    "description": "Allows the app to read all Dynamic Access requests in your organization for administrative inspection without a signed-in user. Includes assessment and approval history. Does not allow approval decisions, other changes, or access to session conversations."
+  },
+  {
+    "type": "New DelegatedWork Scope",
+    "date": "2026-12-16",
+    "name": "DynamicPermissionAssignments.Read.All",
+    "scheme": "DelegatedWork",
+    "description": "Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection on behalf of the signed-in user. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not authorize changes or linked request content, and is not an inventory of all native grants."
+  },
+  {
+    "type": "New DelegatedWork Scope",
+    "date": "2026-12-16",
+    "name": "ChatCallEvents.Read",
+    "scheme": "DelegatedWork",
+    "description": "Allows the app to read call event information for chats in an organization for the signed-in user."
+  },
+  {
+    "type": "New DelegatedWork Scope",
+    "date": "2026-12-16",
+    "name": "ContentHub-Catalog.Read.All",
+    "scheme": "DelegatedWork",
+    "description": "Allows the app to read the Content Hub catalog of published security content packages and the content items they ship, on behalf of the signed-in user. Does not grant access to what your organization has installed."
+  },
+  {
+    "type": "New Application Scope",
+    "date": "2026-12-16",
+    "name": "DynamicPermissionAssignments.Read.All",
+    "scheme": "Application",
+    "description": "Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection without a signed-in user. Does not authorize changes or linked request content, and is not an inventory of all native grants."
+  },
+  {
+    "type": "New DelegatedWork Scope",
+    "date": "2026-12-16",
+    "name": "ContentHub-Installed.ReadWrite.All",
+    "scheme": "DelegatedWork",
+    "description": "Allows the app to read which Content Hub security content packages and content items your organization has installed, and to create, update, and delete installed packages and package-scoped content items in your organization, on behalf of the signed-in user."
+  },
+  {
+    "type": "New Application Scope",
+    "date": "2026-12-16",
+    "name": "ContentHub-Installed.ReadWrite.All",
+    "scheme": "Application",
+    "description": "Allows the app to read which Content Hub security content packages and content items the organization has installed, and to create, update, and delete installed packages and package-scoped content items in the organization, without a signed-in user."
+  },
+  {
+    "type": "New DelegatedWork Scope",
+    "date": "2026-12-16",
+    "name": "DynamicPermissionRequests.Read.All",
+    "scheme": "DelegatedWork",
+    "description": "Allows the app to read all Dynamic Access requests in your organization for administrative inspection on behalf of the signed-in user. Includes assessment and approval history. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not allow approval decisions, other changes, or access to session conversations."
+  },
+  {
+    "type": "New DelegatedWork Scope",
+    "date": "2026-12-16",
+    "name": "DynamicPermissionSubjectAccess.ReadWrite",
+    "scheme": "DelegatedWork",
+    "description": "Allows the app to create and manage Dynamic Access sessions, submit access requests, and read related requests and assignments for the signed-in user, including requests they are authorized to make on behalf of another target. Allows approval or denial only when the signed-in user is an authorized approver. Does not allow tenant-wide administrative reads or access to arbitrary targets."
+  },
+  {
+    "type": "New Application Scope",
+    "date": "2026-12-16",
+    "name": "ChatCallEvents.Read.All",
+    "scheme": "Application",
+    "description": "Allows the app to read call event information for chats for all users in your organization without a signed-in user."
+  },
+  {
     "name": "Policy.ReadWrite.AuthFeatureToggle",
     "scheme": "Application",
     "description": "Allows the app to read and update your organization's feature toggle policy without a signed-in user.",
