@@ -4,126 +4,38 @@
         <title>MS Graph Registry Updates</title>
         <link>https://Mynster9361.github.io/msgraph_notifications</link>
         <description>Real-time notifications for new Microsoft Graph Permissions</description>
-        <lastBuildDate>Wed, 16 Dec 2026 06:02:36 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 06:02:46 GMT</lastBuildDate>
                 <item>
-            <title>[Application] New Permission: ContentHub-Catalog.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Catalog.Read.All-Application</link>
-            <description>Allows the app to read the Content Hub catalog of published security content packages and the content items they ship, without a signed-in user. Does not grant access to what the organization has installed.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">ContentHub-Catalog.Read.All-Application-2026-12-16</guid>
+            <title>[Application] New Permission: Mail-Advanced.ReadWrite.All</title>
+            <link>https://Mynster9361.github.io/msgraph_notifications#perm-Mail-Advanced.ReadWrite.All-Application</link>
+            <description>Allows the app to perform advanced mail operations, including importing MIME content as a non-draft message and reading and writing sensitive message properties, in all mailboxes without a signed-in user.</description>
+            <pubDate>Wed, 30 Dec 2026 06:02:46 GMT</pubDate>
+            <guid isPermaLink="false">Mail-Advanced.ReadWrite.All-Application-2026-12-30</guid>
         </item>
         <item>
-            <title>[Application] New Permission: ChannelCallEvents.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-ChannelCallEvents.Read.All-Application</link>
-            <description>Allows the app to read call event information for channels for all users in your organization without a signed-in user.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">ChannelCallEvents.Read.All-Application-2026-12-16</guid>
+            <title>[DelegatedWork] New Permission: Mail-Advanced.ReadWrite</title>
+            <link>https://Mynster9361.github.io/msgraph_notifications#perm-Mail-Advanced.ReadWrite-DelegatedWork</link>
+            <description>Allows the app to perform advanced mail operations, including importing MIME content as a non-draft message and reading and writing sensitive message properties, on behalf of the signed-in user and in mailboxes shared with them.</description>
+            <pubDate>Wed, 30 Dec 2026 06:02:46 GMT</pubDate>
+            <guid isPermaLink="false">Mail-Advanced.ReadWrite-DelegatedWork-2026-12-30</guid>
         </item>
-        <item>
-            <title>[DelegatedWork] New Permission: ContentHub-Installed.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Installed.Read.All-DelegatedWork</link>
-            <description>Allows the app to read which Content Hub security content packages and package-scoped content items your organization has installed and at what versions, on behalf of the signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">ContentHub-Installed.Read.All-DelegatedWork-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[Application] New Permission: DynamicPermissionSessions.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionSessions.Read.All-Application</link>
-            <description>Allows the app to read all Dynamic Access sessions in your organization for administrative inspection without a signed-in user. Includes intent and clarification content. Does not allow session creation, continuation, submission, or other changes.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">DynamicPermissionSessions.Read.All-Application-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[DelegatedWork] New Permission: DynamicPermissionSessions.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionSessions.Read.All-DelegatedWork</link>
-            <description>Allows the app to read all Dynamic Access sessions in your organization for administrative inspection on behalf of the signed-in user. Includes intent and clarification content. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not allow session creation, continuation, submission, or other changes.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">DynamicPermissionSessions.Read.All-DelegatedWork-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[Application] New Permission: ContentHub-Installed.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Installed.Read.All-Application</link>
-            <description>Allows the app to read which Content Hub security content packages and package-scoped content items the organization has installed and at what versions, without a signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">ContentHub-Installed.Read.All-Application-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[DelegatedWork] New Permission: ChannelCallEvents.Read</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-ChannelCallEvents.Read-DelegatedWork</link>
-            <description>Allows the app to read call event information for channels in an organization for the signed-in user.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">ChannelCallEvents.Read-DelegatedWork-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[Application] New Permission: DynamicPermissionRequests.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionRequests.Read.All-Application</link>
-            <description>Allows the app to read all Dynamic Access requests in your organization for administrative inspection without a signed-in user. Includes assessment and approval history. Does not allow approval decisions, other changes, or access to session conversations.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">DynamicPermissionRequests.Read.All-Application-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[DelegatedWork] New Permission: DynamicPermissionAssignments.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionAssignments.Read.All-DelegatedWork</link>
-            <description>Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection on behalf of the signed-in user. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not authorize changes or linked request content, and is not an inventory of all native grants.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">DynamicPermissionAssignments.Read.All-DelegatedWork-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[DelegatedWork] New Permission: ChatCallEvents.Read</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-ChatCallEvents.Read-DelegatedWork</link>
-            <description>Allows the app to read call event information for chats in an organization for the signed-in user.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">ChatCallEvents.Read-DelegatedWork-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[DelegatedWork] New Permission: ContentHub-Catalog.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Catalog.Read.All-DelegatedWork</link>
-            <description>Allows the app to read the Content Hub catalog of published security content packages and the content items they ship, on behalf of the signed-in user. Does not grant access to what your organization has installed.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">ContentHub-Catalog.Read.All-DelegatedWork-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[Application] New Permission: DynamicPermissionAssignments.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionAssignments.Read.All-Application</link>
-            <description>Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection without a signed-in user. Does not authorize changes or linked request content, and is not an inventory of all native grants.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">DynamicPermissionAssignments.Read.All-Application-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[DelegatedWork] New Permission: ContentHub-Installed.ReadWrite.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Installed.ReadWrite.All-DelegatedWork</link>
-            <description>Allows the app to read which Content Hub security content packages and content items your organization has installed, and to create, update, and delete installed packages and package-scoped content items in your organization, on behalf of the signed-in user.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">ContentHub-Installed.ReadWrite.All-DelegatedWork-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[Application] New Permission: ContentHub-Installed.ReadWrite.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Installed.ReadWrite.All-Application</link>
-            <description>Allows the app to read which Content Hub security content packages and content items the organization has installed, and to create, update, and delete installed packages and package-scoped content items in the organization, without a signed-in user.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">ContentHub-Installed.ReadWrite.All-Application-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[DelegatedWork] New Permission: DynamicPermissionRequests.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionRequests.Read.All-DelegatedWork</link>
-            <description>Allows the app to read all Dynamic Access requests in your organization for administrative inspection on behalf of the signed-in user. Includes assessment and approval history. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not allow approval decisions, other changes, or access to session conversations.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">DynamicPermissionRequests.Read.All-DelegatedWork-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[DelegatedWork] New Permission: DynamicPermissionSubjectAccess.ReadWrite</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionSubjectAccess.ReadWrite-DelegatedWork</link>
-            <description>Allows the app to create and manage Dynamic Access sessions, submit access requests, and read related requests and assignments for the signed-in user, including requests they are authorized to make on behalf of another target. Allows approval or denial only when the signed-in user is an authorized approver. Does not allow tenant-wide administrative reads or access to arbitrary targets.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">DynamicPermissionSubjectAccess.ReadWrite-DelegatedWork-2026-12-16</guid>
-        </item>
-        <item>
-            <title>[Application] New Permission: ChatCallEvents.Read.All</title>
-            <link>https://Mynster9361.github.io/msgraph_notifications#perm-ChatCallEvents.Read.All-Application</link>
-            <description>Allows the app to read call event information for chats for all users in your organization without a signed-in user.</description>
-            <pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate>
-            <guid isPermaLink="false">ChatCallEvents.Read.All-Application-2026-12-16</guid>
-        </item>
+<item><title>[Application] New Permission: ContentHub-Catalog.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Catalog.Read.All-Application</link><description>Allows the app to read the Content Hub catalog of published security content packages and the content items they ship, without a signed-in user. Does not grant access to what the organization has installed.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">ContentHub-Catalog.Read.All-Application-2026-12-16</guid></item>
+<item><title>[Application] New Permission: ChannelCallEvents.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-ChannelCallEvents.Read.All-Application</link><description>Allows the app to read call event information for channels for all users in your organization without a signed-in user.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">ChannelCallEvents.Read.All-Application-2026-12-16</guid></item>
+<item><title>[DelegatedWork] New Permission: ContentHub-Installed.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Installed.Read.All-DelegatedWork</link><description>Allows the app to read which Content Hub security content packages and package-scoped content items your organization has installed and at what versions, on behalf of the signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">ContentHub-Installed.Read.All-DelegatedWork-2026-12-16</guid></item>
+<item><title>[Application] New Permission: DynamicPermissionSessions.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionSessions.Read.All-Application</link><description>Allows the app to read all Dynamic Access sessions in your organization for administrative inspection without a signed-in user. Includes intent and clarification content. Does not allow session creation, continuation, submission, or other changes.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">DynamicPermissionSessions.Read.All-Application-2026-12-16</guid></item>
+<item><title>[DelegatedWork] New Permission: DynamicPermissionSessions.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionSessions.Read.All-DelegatedWork</link><description>Allows the app to read all Dynamic Access sessions in your organization for administrative inspection on behalf of the signed-in user. Includes intent and clarification content. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not allow session creation, continuation, submission, or other changes.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">DynamicPermissionSessions.Read.All-DelegatedWork-2026-12-16</guid></item>
+<item><title>[Application] New Permission: ContentHub-Installed.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Installed.Read.All-Application</link><description>Allows the app to read which Content Hub security content packages and package-scoped content items the organization has installed and at what versions, without a signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">ContentHub-Installed.Read.All-Application-2026-12-16</guid></item>
+<item><title>[DelegatedWork] New Permission: ChannelCallEvents.Read</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-ChannelCallEvents.Read-DelegatedWork</link><description>Allows the app to read call event information for channels in an organization for the signed-in user.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">ChannelCallEvents.Read-DelegatedWork-2026-12-16</guid></item>
+<item><title>[Application] New Permission: DynamicPermissionRequests.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionRequests.Read.All-Application</link><description>Allows the app to read all Dynamic Access requests in your organization for administrative inspection without a signed-in user. Includes assessment and approval history. Does not allow approval decisions, other changes, or access to session conversations.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">DynamicPermissionRequests.Read.All-Application-2026-12-16</guid></item>
+<item><title>[DelegatedWork] New Permission: DynamicPermissionAssignments.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionAssignments.Read.All-DelegatedWork</link><description>Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection on behalf of the signed-in user. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not authorize changes or linked request content, and is not an inventory of all native grants.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">DynamicPermissionAssignments.Read.All-DelegatedWork-2026-12-16</guid></item>
+<item><title>[DelegatedWork] New Permission: ChatCallEvents.Read</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-ChatCallEvents.Read-DelegatedWork</link><description>Allows the app to read call event information for chats in an organization for the signed-in user.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">ChatCallEvents.Read-DelegatedWork-2026-12-16</guid></item>
+<item><title>[DelegatedWork] New Permission: ContentHub-Catalog.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Catalog.Read.All-DelegatedWork</link><description>Allows the app to read the Content Hub catalog of published security content packages and the content items they ship, on behalf of the signed-in user. Does not grant access to what your organization has installed.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">ContentHub-Catalog.Read.All-DelegatedWork-2026-12-16</guid></item>
+<item><title>[Application] New Permission: DynamicPermissionAssignments.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionAssignments.Read.All-Application</link><description>Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection without a signed-in user. Does not authorize changes or linked request content, and is not an inventory of all native grants.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">DynamicPermissionAssignments.Read.All-Application-2026-12-16</guid></item>
+<item><title>[DelegatedWork] New Permission: ContentHub-Installed.ReadWrite.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Installed.ReadWrite.All-DelegatedWork</link><description>Allows the app to read which Content Hub security content packages and content items your organization has installed, and to create, update, and delete installed packages and package-scoped content items in your organization, on behalf of the signed-in user.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">ContentHub-Installed.ReadWrite.All-DelegatedWork-2026-12-16</guid></item>
+<item><title>[Application] New Permission: ContentHub-Installed.ReadWrite.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-ContentHub-Installed.ReadWrite.All-Application</link><description>Allows the app to read which Content Hub security content packages and content items the organization has installed, and to create, update, and delete installed packages and package-scoped content items in the organization, without a signed-in user.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">ContentHub-Installed.ReadWrite.All-Application-2026-12-16</guid></item>
+<item><title>[DelegatedWork] New Permission: DynamicPermissionRequests.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionRequests.Read.All-DelegatedWork</link><description>Allows the app to read all Dynamic Access requests in your organization for administrative inspection on behalf of the signed-in user. Includes assessment and approval history. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not allow approval decisions, other changes, or access to session conversations.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">DynamicPermissionRequests.Read.All-DelegatedWork-2026-12-16</guid></item>
+<item><title>[DelegatedWork] New Permission: DynamicPermissionSubjectAccess.ReadWrite</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-DynamicPermissionSubjectAccess.ReadWrite-DelegatedWork</link><description>Allows the app to create and manage Dynamic Access sessions, submit access requests, and read related requests and assignments for the signed-in user, including requests they are authorized to make on behalf of another target. Allows approval or denial only when the signed-in user is an authorized approver. Does not allow tenant-wide administrative reads or access to arbitrary targets.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">DynamicPermissionSubjectAccess.ReadWrite-DelegatedWork-2026-12-16</guid></item>
+<item><title>[Application] New Permission: ChatCallEvents.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-ChatCallEvents.Read.All-Application</link><description>Allows the app to read call event information for chats for all users in your organization without a signed-in user.</description><pubDate>Wed, 16 Dec 2026 06:02:36 GMT</pubDate><guid isPermaLink="false">ChatCallEvents.Read.All-Application-2026-12-16</guid></item>
 <item><title>[Application] New Permission: Policy.ReadWrite.AuthFeatureToggle</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-Policy.ReadWrite.AuthFeatureToggle-Application</link><description>Allows the app to read and update your organization's feature toggle policy without a signed-in user.</description><pubDate>Tue, 24 Nov 2026 16:39:40 GMT</pubDate><guid isPermaLink="false">Policy.ReadWrite.AuthFeatureToggle-Application-2026-11-24</guid></item>
 <item><title>[Application] New Permission: Policy.Read.AuthFeatureToggle</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-Policy.Read.AuthFeatureToggle-Application</link><description>Allows the app to read your organization's feature toggle policy without a signed-in user.</description><pubDate>Tue, 24 Nov 2026 16:39:40 GMT</pubDate><guid isPermaLink="false">Policy.Read.AuthFeatureToggle-Application-2026-11-24</guid></item>
 <item><title>[DelegatedWork] New Permission: Policy.ReadWrite.AuthFeatureToggle</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-Policy.ReadWrite.AuthFeatureToggle-DelegatedWork</link><description>Allows the app to read and update your organization's feature toggle policy on behalf of the signed-in user.</description><pubDate>Tue, 24 Nov 2026 16:39:40 GMT</pubDate><guid isPermaLink="false">Policy.ReadWrite.AuthFeatureToggle-DelegatedWork-2026-11-24</guid></item>
@@ -155,7 +67,5 @@
 <item><title>[DelegatedWork] New Permission: AutomationIntegrations.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-AutomationIntegrations.Read.All-DelegatedWork</link><description>Allows the app to read all security automation integrations on behalf of the signed-in user.</description><pubDate>Thu, 05 Nov 2026 13:40:05 GMT</pubDate><guid isPermaLink="false">AutomationIntegrations.Read.All-DelegatedWork-2026-11-05</guid></item>
 <item><title>[Application] New Permission: AutomationPlaybooks.ReadWrite.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-AutomationPlaybooks.ReadWrite.All-Application</link><description>Allows the app to list security playbooks and read, create, update, and delete generated playbooks without a signed-in user.</description><pubDate>Thu, 05 Nov 2026 13:40:05 GMT</pubDate><guid isPermaLink="false">AutomationPlaybooks.ReadWrite.All-Application-2026-11-05</guid></item>
 <item><title>[Application] New Permission: AutomationPlaybooks.ReadExecutions.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-AutomationPlaybooks.ReadExecutions.All-Application</link><description>Allows the app to read all security playbook executions without a signed-in user.</description><pubDate>Thu, 05 Nov 2026 13:40:05 GMT</pubDate><guid isPermaLink="false">AutomationPlaybooks.ReadExecutions.All-Application-2026-11-05</guid></item>
-<item><title>[Application] New Permission: AutomationRules.Read.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-AutomationRules.Read.All-Application</link><description>Allows the app to read all security automation rules, without a signed-in user.</description><pubDate>Thu, 05 Nov 2026 13:40:05 GMT</pubDate><guid isPermaLink="false">AutomationRules.Read.All-Application-2026-11-05</guid></item>
-<item><title>[DelegatedWork] New Permission: AutomationPlaybooks.ReadExecutions.All</title><link>https://Mynster9361.github.io/msgraph_notifications#perm-AutomationPlaybooks.ReadExecutions.All-DelegatedWork</link><description>Allows the app to read all security playbook executions on behalf of the signed-in user.</description><pubDate>Thu, 05 Nov 2026 13:40:05 GMT</pubDate><guid isPermaLink="false">AutomationPlaybooks.ReadExecutions.All-DelegatedWork-2026-11-05</guid></item>
     </channel>
 </rss>

@@ -1,5 +1,19 @@
 [
   {
+    "name": "Mail-Advanced.ReadWrite.All",
+    "type": "New Application Scope",
+    "date": "2026-12-30",
+    "description": "Allows the app to perform advanced mail operations, including importing MIME content as a non-draft message and reading and writing sensitive message properties, in all mailboxes without a signed-in user.",
+    "scheme": "Application"
+  },
+  {
+    "name": "Mail-Advanced.ReadWrite",
+    "type": "New DelegatedWork Scope",
+    "date": "2026-12-30",
+    "description": "Allows the app to perform advanced mail operations, including importing MIME content as a non-draft message and reading and writing sensitive message properties, on behalf of the signed-in user and in mailboxes shared with them.",
+    "scheme": "DelegatedWork"
+  },
+  {
     "type": "New Application Scope",
     "date": "2026-12-16",
     "name": "ContentHub-Catalog.Read.All",
